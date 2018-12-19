@@ -32,6 +32,8 @@
 | java版本 | 如：1.8.0_60 |
 | jvm名称 | 如：Java HotSpot(TM) 64-Bit Server VM |
 | classpath: | 如：  /export/servers/tomcat8.0.30/bin/bootstrap.jar |
+| db url | 数据库连接串  |
+| 数据库用户名 | ******  |
 | 启动时间 |   |
 | 是否允许重置统计 | 默认true |
 | 重置次数 |   |
