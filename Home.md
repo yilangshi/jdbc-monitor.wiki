@@ -53,6 +53,8 @@
 | Statement打开次数| |
 | PreparedStatement打开次数 | |
 | CallableStatement打开次数 | |
+| Clob打开次数 | |
+| Blob打开次数 | |
 | 提交数| |
 | 回滚数| |
 
